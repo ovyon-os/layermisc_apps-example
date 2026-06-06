@@ -1,0 +1,4 @@
+# https://developers.ovyon.io/docs/apps/repository#repository-configuration
+name: Example OVYON OS app repository
+url: 'https://github.com/ovyon/apps-example'
+maintainer: Awesome Maintainer <awesome@example.com>
